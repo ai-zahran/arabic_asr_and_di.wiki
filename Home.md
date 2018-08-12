@@ -14,6 +14,7 @@ The output of the recognizer is currently falling for the complex morphology of 
 The work done on Arabic dialect identification builds upon the work done by the MIT-QCRI team on the MGB-3 Arabic dialect identification challenge [2]. The project uses i-vectors extracted for the utterances to predict the dialect of the utterance using one of two methods:
  - Cosine-distance scoring (CDS)
  - A Siamese neural network
+Check the [Arabic DI wiki page](https://github.com/ai-zahran/arabic_asr_and_di/wiki/Arabic-DI) for more details about the project.
 ### Work yet to be done
  - To maximize the performance, the authors suggested merging the output of both classifiers. Furthermore, other feature types should be explored, especially phonemic features.
 
