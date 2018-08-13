@@ -3,8 +3,8 @@
 This repository contains the work done on Arabic speech recognition and Arabic dialect identification projects for RedHenLab as part of GSoC 2018. In this wiki, we will outline each of the projects.
 
 ## Arabic Speech Recognition
-The Arabic speech recognition project builds upon the work done by the Aalto team in the MGB-3 2018 challenge for Arabic speech recognition [1]. The project build multiple GMM's sequentially, using alignments from each GMM to train the next, then moves to extracting i-vectors and training a TDNN using the extracted features and i-vectors.
-The models were trained on the Gale Arabic data conversation speech data set, which UPenn's LDC kindly provided for the purpose of this GSoC project.
+The Arabic speech recognition project builds upon the work done by the Aalto team in the MGB-3 2018 challenge for Arabic speech recognition [1]. The project builds multiple GMM's sequentially, using alignments from each GMM to train the next, then moves to extracting i-vectors and training a TDNN using the extracted features and i-vectors.
+The models were trained on the Gale Arabic conversation speech data set, which [UPenn's LDC](https://www.ldc.upenn.edu/) kindly provided for the purpose of this GSoC project.
 Check the [Arabic ASR wiki page](https://github.com/ai-zahran/arabic_asr_and_di/wiki/Arabic-ASR) for more information about the project.
 
 ### Work yet to be done
